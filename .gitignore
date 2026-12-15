@@ -1,1 +1,44 @@
+# Compiled executables
+*.exe
+*.out
+*.bin
+*.app
 
+# Object files and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# CUDA compilation outputs
+*.ptx
+*.cubin
+*.fatbin
+
+# NVIDIA profiling reports
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+
+# Build directories
+build/
+bin/
+dist/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
