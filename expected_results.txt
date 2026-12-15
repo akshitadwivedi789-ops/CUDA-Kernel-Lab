@@ -1,0 +1,90 @@
+CUDA KERNEL LAB - EXPECTED RESULTS
+
+Fundamentals
+
+vector_add.cu
+11 22 33 44 55 66 77 88 99
+
+vector_multiply.cu
+2 4 6 8 10 12 14 16 18
+
+multiblock_add.cu (first 50 elements)
+0 11 22 33 44 55 66 77 88 99
+110 121 132 143 154 165 176 187 198 209
+220 231 242 253 264 275 286 297 308 319
+330 341 352 363 374 385 396 407 418 429
+440 451 462 473 484 495 506 517 528 539
+
+
+Matrix
+
+matrix_add.cu
+10 10 10
+10 10 10
+10 10 10
+
+matrix_transpose.cu
+1 4 7
+2 5 8
+3 6 9
+
+multiblock_transpose.cu
+1 8  15 22 29 36 43
+2 9  16 23 30 37 44
+3 10 17 24 31 38 45
+4 11 18 25 32 39 46
+5 12 19 26 33 40 47
+6 13 20 27 34 41 48
+7 14 21 28 35 42 49
+
+elementwise_multiply.cu
+1  4  9
+16 25 36
+49 64 81
+
+matrix_multiply.cu
+30  24  18
+84  69  54
+138 114 90
+
+tiled_matmul.cu
+80  70  60  50
+240 214 188 162
+400 358 316 274
+560 502 444 386
+
+
+Reduction
+
+global_reduction.cu
+36
+
+shared_reduction.cu
+36
+
+warp_reduction.cu
+528
+
+
+Convolution
+
+single_thread.cu
+35 40 45 60 65 70 85 90 95
+
+parallel.cu
+35 40 45 60 65 70 85 90 95
+
+shared_memory.cu
+35 40 45 60 65 70 85 90 95
+
+
+Memory
+
+contiguous_access.cu
+All values match.
+0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
+
+strided_access.cu
+All values match.
+0 32 64 96 128 160 192 224 256 288
+320 352 384 416 448 480 512 544 576 608
