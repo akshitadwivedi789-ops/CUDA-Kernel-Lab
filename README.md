@@ -66,6 +66,7 @@ CUDA-Kernel-Lab/
 │   ├── contiguous_access.cu
 │   └── strided_access.cu
 ├── .gitignore
+├── test_results.txt
 └── README.md
 ```
 
@@ -116,11 +117,14 @@ Example:
 nvcc fundamentals/vector_add.cu -o vector_add
 ./vector_add
 ```
+## Testing and Verification
 
-## Testing Environment
+All 17 CUDA programs were individually compiled and executed
+using an NVIDIA T4 GPU through Google Colab.
 
-The original experiments were developed and tested using an
-NVIDIA T4 GPU through Google Colab.
+All observed outputs matched the expected results.
+
+Verified outputs are documented in `test_results.txt`.
 
 ## Project Objectives
 
