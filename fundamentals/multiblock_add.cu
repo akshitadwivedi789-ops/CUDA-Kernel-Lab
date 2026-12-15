@@ -41,7 +41,7 @@ int main() {
 
     cudaMemcpy(h_c, d_c, sizeof(int) * SIZE, cudaMemcpyDeviceToHost);
 
-    for (int i = 0; i < SIZE; i++) {
+    for (int i = 0; i < 50; i++) {
         std::cout
             << h_a[i]
             << " + "
